@@ -1,0 +1,563 @@
+/* Product Details Page Styles */
+
+/* Hero Section */
+.product-hero {
+    background-color: var(--primary);
+    color: white;
+    padding: 60px 0;
+    text-align: center;
+}
+
+.product-hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.product-hero p {
+    font-size: 18px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Product Categories */
+.products-content {
+    padding: 60px 0;
+}
+
+.product-category {
+    margin-bottom: 60px;
+}
+
+.product-category h2 {
+    font-size: 36px;
+    color: var(--primary);
+    margin-bottom: 15px;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+.product-category h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100px;
+    height: 3px;
+    background-color: var(--secondary);
+}
+
+.category-description {
+    font-size: 18px;
+    color: var(--gray);
+    margin-bottom: 40px;
+    max-width: 900px;
+}
+
+/* Product Items */
+.product-item {
+    margin-bottom: 50px;
+    border-radius: 8px;
+    background-color: white;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+.product-header {
+    background-color: var(--light);
+    padding: 25px 30px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.product-header h3 {
+    font-size: 26px;
+    margin: 0 0 10px;
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.product-subtitle {
+    color: var(--gray);
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.product-content {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 30px;
+}
+
+.product-image {
+    flex: 0 0 40%;
+    padding-right: 30px;
+}
+
+.product-image img {
+    width: 100%;
+    border-radius: 6px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.product-description {
+    flex: 0 0 60%;
+}
+
+.product-description.full-width {
+    flex: 0 0 100%;
+    text-align: center;
+    padding: 30px 0;
+}
+
+.product-description p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--dark);
+    margin-bottom: 20px;
+}
+
+/* Features Section */
+.product-features, 
+.product-applications {
+    margin: 30px 0;
+}
+
+.product-features h4,
+.product-applications h4,
+.product-specs h4 {
+    font-size: 20px;
+    color: var(--primary);
+    margin-bottom: 15px;
+    position: relative;
+    padding-left: 15px;
+}
+
+.product-features h4::before,
+.product-applications h4::before,
+.product-specs h4::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 5px;
+    height: 24px;
+    background-color: var(--secondary);
+}
+
+.product-features ul,
+.product-applications ul {
+    list-style: none;
+    padding: 0;
+}
+
+.product-features li,
+.product-applications li {
+    margin-bottom: 15px;
+    padding-left: 20px;
+    position: relative;
+}
+
+.product-features li::before,
+.product-applications li::before {
+    content: '\f058';
+    font-family: 'Font Awesome 5 Free';
+    font-weight: 900;
+    color: var(--secondary);
+    position: absolute;
+    left: 0;
+    top: 2px;
+}
+
+.product-features li strong,
+.product-applications li strong {
+    display: block;
+    font-size: 17px;
+    margin-bottom: 5px;
+    color: var(--dark);
+}
+
+.product-features li p,
+.product-applications li p {
+    margin: 0;
+    color: var(--gray);
+}
+
+/* Specifications Table */
+.product-specs {
+    margin-top: 30px;
+}
+
+.product-specs table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.product-specs table th,
+.product-specs table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.product-specs table th {
+    width: 30%;
+    font-weight: 600;
+    color: var(--primary);
+    background-color: #f8f8f8;
+}
+
+.product-conclusion {
+    font-size: 18px;
+    color: var(--primary);
+    font-weight: 500;
+    margin: 30px 0;
+    padding: 15px;
+    border-left: 3px solid var(--secondary);
+    background-color: rgba(14, 131, 143, 0.05);
+}
+
+/* Call to Action */
+.cta-section {
+    background-color: var(--primary);
+    color: white;
+    padding: 60px 0;
+    text-align: center;
+}
+
+.cta-section h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.cta-section p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    font-weight: 600;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: var(--secondary);
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #0a6d78;
+}
+
+.btn-light {
+    background-color: white;
+    color: var(--primary);
+}
+
+.btn-light:hover {
+    background-color: #f2f2f2;
+}
+
+/* Category separator */
+.product-category:not(:last-child) {
+    border-bottom: 1px solid #e5e5e5;
+    padding-bottom: 20px;
+}
+
+/* Back to top button */
+.back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 45px;
+    height: 45px;
+    background-color: var(--secondary);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+.back-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+.back-to-top:hover {
+    background-color: var(--primary);
+}
+
+.back-to-top i {
+    font-size: 20px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 992px) {
+    .product-content {
+        flex-direction: column;
+    }
+    
+    .product-image, 
+    .product-description {
+        flex: 0 0 100%;
+        padding-right: 0;
+    }
+    
+    .product-image {
+        margin-bottom: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .product-hero h1 {
+        font-size: 32px;
+    }
+    
+    .product-category h2 {
+        font-size: 28px;
+    }
+    
+    .product-header h3 {
+        font-size: 22px;
+    }
+    
+    .product-subtitle {
+        font-size: 16px;
+    }
+    
+    .category-description {
+        font-size: 16px;
+    }
+}
+
+
+/* Add this CSS to your styles.css file */
+.enquiry-button {
+    position: fixed;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 999;
+  }
+  
+  .enquiry-button button {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: var(--secondary, #ffa500);
+    border: none;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .enquiry-button button:hover {
+    background-color: var(--primary, #0d3d56);
+    transform: scale(1.05);
+  }
+  
+  .enquiry-modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.5);
+  }
+  
+  .enquiry-content {
+    background-color: #fff;
+    margin: 5% auto;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+    width: 400px;
+    max-width: 90%;
+    position: relative;
+    animation: modalFade 0.3s;
+  }
+  
+  @keyframes modalFade {
+    from {opacity: 0; transform: translateY(-30px);}
+    to {opacity: 1; transform: translateY(0);}
+  }
+  
+  .close-btn {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    font-size: 24px;
+    color: #aaa;
+    cursor: pointer;
+    transition: color 0.3s;
+  }
+  
+  .close-btn:hover {
+    color: var(--primary, #0d3d56);
+  }
+  
+  .enquiry-content h2 {
+    color: var(--primary, #0d3d56);
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    margin-bottom: 20px;
+    text-align: center;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--secondary, #ffa500);
+  }
+  
+  .form-group {
+    margin-bottom: 15px;
+  }
+  
+  .form-group.half {
+    width: 48%;
+    display: inline-block;
+  }
+  
+  .form-group.half:nth-child(odd) {
+    margin-right: 4%;
+  }
+  
+  .enquiry-content input[type="text"],
+  .enquiry-content input[type="email"],
+  .enquiry-content input[type="tel"],
+  .enquiry-content select,
+  .enquiry-content textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 14px;
+  }
+  
+  .phone-input {
+    display: flex;
+  }
+  
+  .phone-input select {
+    width: 30%;
+    margin-right: 5px;
+  }
+  
+  .phone-input input {
+    width: 70%;
+  }
+  
+  .enquiry-content textarea {
+    min-height: 100px;
+    resize: vertical;
+  }
+  
+  .enquiry-content select {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    background-image: url("data:image/svg+xml;utf8,<svg fill='black' height='24' viewBox='0 0 24 24' width='24' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/><path d='M0 0h24v24H0z' fill='none'/></svg>");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+  }
+  
+  .submit-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--secondary, #ffa500);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .submit-btn:hover {
+    background-color: var(--primary, #0d3d56);
+  }
+  
+  @media (max-width: 768px) {
+    .enquiry-button {
+      right: 15px;
+      bottom: 15px;
+      top: auto;
+      transform: none;
+    }
+    
+    .enquiry-button button {
+      width: 50px;
+      height: 50px;
+      font-size: 20px;
+    }
+    
+    .form-group.half {
+      width: 100%;
+      margin-right: 0;
+    }
+  }
+
+/* Add these CSS styles for the international telephone input */
+.iti {
+    width: 100%;
+    margin-bottom: 0;
+  }
+  
+  .iti__flag-container {
+    display: flex;
+  }
+  
+  /* Adjust the input field */
+  .iti input#mobileNumber {
+    padding-left: 90px;
+  }
+  
+  /* Make the dropdown match your form styling */
+  .iti__country-list {
+    border-radius: 4px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 14px;
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  }
+  
+  .iti__country.iti__preferred {
+    margin-bottom: 6px;
+  }
+  
+  .iti__country {
+    padding: 8px 10px;
+  }
+  
+  /* Remove our custom phone input styling that's no longer needed */
+  .phone-input {
+    display: block;
+  }
+  
+  .phone-input select {
+    display: none;
+  }
+  
+  .phone-input input {
+    width: 100%;
+}

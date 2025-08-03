@@ -1,0 +1,457 @@
+/* Projects & Clients Page Styles */
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(rgba(13, 61, 86, 0.8), rgba(13, 61, 86, 0.9)), url('../images/hero-projects.jpg');
+    background-size: cover;
+    background-position: center;
+    color: var(--light);
+    text-align: center;
+    padding: 100px 0;
+    margin-bottom: 60px;
+}
+
+.hero-section h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero-section p {
+    font-size: 18px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Featured Projects Section */
+.featured-projects {
+    padding: 60px 0;
+}
+
+.featured-projects h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 40px;
+    color: var(--primary);
+    position: relative;
+}
+
+.featured-projects h2:after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: var(--secondary);
+    margin: 20px auto 0;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.project-card {
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.project-image {
+    position: relative;
+    height: 250px;
+    overflow: hidden;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.project-card:hover .project-image img {
+    transform: scale(1.05);
+}
+
+.project-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+    padding: 20px;
+    color: white;
+    transition: background 0.3s ease;
+}
+
+.project-overlay h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.project-overlay p {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+/* Clients Section */
+.clients-section {
+    padding: 60px 0;
+    background-color: #f8f9fa;
+    text-align: center;
+}
+
+.clients-section h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: var(--primary);
+}
+
+.clients-section p {
+    max-width: 700px;
+    margin: 0 auto 40px;
+    color: var(--gray);
+}
+
+.clients-marquee {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    background-color: rgba(0, 0, 0, 0.05);
+    padding: 40px 0;
+}
+
+.marquee-wrapper {
+    width: 100%;
+    overflow: hidden;
+}
+
+.marquee-content {
+    display: flex;
+    animation: marquee 30s linear infinite;
+}
+
+.client-logo {
+    min-width: 180px;
+    height: 80px;
+    margin: 0 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    filter: grayscale(100%) opacity(0.6);
+    transition: filter 0.3s ease;
+}
+
+.client-logo:hover {
+    filter: grayscale(0%) opacity(1);
+}
+
+.client-logo img {
+    max-width: 100%;
+    max-height: 78px;
+}
+
+@keyframes marquee {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+/* For continuous scrolling effect, we'll use JavaScript to duplicate the content */
+.marquee-content {
+    padding-right: 100%; /* Ensures no gap during animation */
+}
+
+/* Latest Posts Section */
+.latest-posts {
+    padding: 60px 0;
+}
+
+.latest-posts h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 40px;
+    color: var(--primary);
+    position: relative;
+}
+
+.latest-posts h2:after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: var(--secondary);
+    margin: 20px auto 0;
+}
+
+.posts-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.post-card {
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    background-color: white;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.post-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.post-image {
+    height: 220px;
+    overflow: hidden;
+}
+
+.post-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.post-card:hover .post-image img {
+    transform: scale(1.05);
+}
+
+.post-content {
+    padding: 25px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.post-content h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.post-meta {
+    display: flex;
+    font-size: 14px;
+    color: var(--gray);
+    margin-bottom: 15px;
+}
+
+.post-date {
+    margin-right: 15px;
+}
+
+.post-comments {
+    position: relative;
+    padding-left: 15px;
+}
+
+.post-comments:before {
+    content: '•';
+    position: absolute;
+    left: 5px;
+}
+
+.post-content p {
+    margin-bottom: 20px;
+    color: var(--dark);
+    line-height: 1.6;
+    flex-grow: 1;
+}
+
+.read-more {
+    align-self: flex-start;
+    color: var(--secondary);
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.read-more:hover {
+    color: var(--primary);
+}
+
+/* Project Categories Section */
+.project-categories {
+    padding: 60px 0;
+    background-color: #f8f9fa;
+}
+
+.project-categories h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 40px;
+    color: var(--primary);
+    position: relative;
+}
+
+.project-categories h2:after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: var(--secondary);
+    margin: 20px auto 0;
+}
+
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.category-card {
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-decoration: none;
+    color: var(--dark);
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.category-icon {
+    font-size: 36px;
+    color: var(--secondary);
+    margin-bottom: 15px;
+}
+
+.category-card h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: var(--primary);
+}
+
+.category-card p {
+    font-size: 14px;
+    color: var(--gray);
+}
+
+/* CTA Section */
+.cta-section {
+    padding: 80px 0;
+    background: linear-gradient(rgba(13, 61, 86, 0.9), rgba(13, 61, 86, 1)), url('../images/cta-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+}
+
+.cta-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.cta-content h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.cta-content p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: var(--secondary);
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #e69400;
+    transform: translateY(-2px);
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .categories-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 80px 0;
+    }
+    
+    .hero-section h1 {
+        font-size: 32px;
+    }
+    
+    .posts-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .client-logo {
+        min-width: 150px;
+        margin: 0 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .categories-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .project-image,
+    .post-image {
+        height: 200px;
+    }
+    
+    .hero-section h1 {
+        font-size: 28px;
+    }
+    
+    .featured-projects h2,
+    .clients-section h2,
+    .latest-posts h2,
+    .project-categories h2 {
+        font-size: 26px;
+    }
+}

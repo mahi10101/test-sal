@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - SAL Industries</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.13/css/intlTelInput.css">
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="stylesheet" href="./css/contact.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo-nav">
+                <a href="index.html" class="logo-link">
+                    <img src="./images/logo.png" alt="SAL Industries Logo" class="logo">
+                </a>
+                <div class="mobile-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" id="nav-home" style="font-weight: 100;">Home</a></li>
+                    <li><a href="about.html" id="nav-about" style="font-weight: 100;">About</a></li>
+                    <li class="has-dropdown">
+                        <a href="products.html" id="nav-products" style="font-weight: 100;">Products & Services</a>
+                        <div class="dropdown-menu" style="width: 370px; line-height: 1;">
+                            <ul>
+                                <li style="border: none;"><a href="./products.html#architectural" id="nav-architectural">Architectural & Decorative</a></li>
+                                <li style="border: none;"><a href="./products.html#system" id="nav-cladding">Cladding & Systems</a></li>
+                                <li style="border: none;"><a href="./products.html#laser-cutting" id="nav-laser-cutting">Laser Cutting (CNC)</a></li>
+                                <li style="border: none;"><a href="./products.html#stainless-steel-fabrication" id="nav-stainless-steel">Stainless Steel Fabrication Services</a></li>
+                                <li style="border: none;"><a href="./products.html#custom-metal-fabrication" id="nav-metal-fabrication">Metal Fabrication Services</a></li>
+                                <li class="highlighted-item" style="border: none;"><a href="./products.html#fabrication-trading" id="nav-fabrication-trading">Fabrication & Trading | HoReCa/F&B</a></li>
+                                <li class="highlighted-item" style="border: none;"><a href="./products.html#commercial-kitchen-maintenance" id="nav-kitchen-maintenance">Commercial Kitchen Maintenance</a></li>
+                                <li class="highlighted-item" style="border: none;"><a href="./products.html#commercial-kitchen-design" id="nav-kitchen-design">Kitchen Design & Consultancy | HoReCa</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="has-dropdown">
+                        <a href="industries.html" id="nav-industries" style="font-weight: 100;">Industries</a>
+                        <div class="dropdown-menu" style="line-height: 1;">
+                            <ul>
+                                <li style="border: none;"><a href="industries.html#construction" id="nav-construction">Constructions</a></li>
+                                <li style="border: none;"><a href="industries.html#horeca" id="nav-horeca">HoReCa</a></li>
+                                <li style="border: none;"><a href="industries.html#retail" id="nav-retail">Retail & Commercial Spaces</a></li>
+                                <li style="border: none;"><a href="industries.html#manufacturing" id="nav-manufacturing">Industrial & Manufacturing</a></li>
+                                <li style="border: none;"><a href="industries.html#interior-design" id="nav-interior-design">Interior Design & Fitout</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li><a href="clients-projects.html" id="nav-clients-projects" style="font-weight: 100;">Clients & Projects</a></li>
+                    <li class="active"><a href="contact.html" id="nav-contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+   
+
+    <!-- Contact Form & Map Section -->
+    <section class="contact-form-map-section">
+        <div class="container">
+            <div class="contact-form-map-grid">
+                <div class="contact-form-container">
+                    <h2>Send us a Message</h2>
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Full Name*</label>
+                            <input type="text" id="name" name="name" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address*</label>
+                            <input type="email" id="email" name="email" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group phone-group">
+                            <label for="phone">Phone Number*</label>
+                            <input type="tel" id="phone" name="phone" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Subject*</label>
+                            <input type="text" id="subject" name="subject" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="inquiry-type">Inquiry Type</label>
+                            <select id="inquiry-type" name="inquiry-type" class="form-control">
+                                <option value="">Select an option</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="quote">Request a Quote</option>
+                                <option value="support">Technical Support</option>
+                                <option value="partnership">Partnership Opportunity</option>
+                                <option value="career">Career Inquiry</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message*</label>
+                            <textarea id="message" name="message" class="form-control" rows="5" required></textarea>
+                        </div>
+                        
+                        <div class="form-button">
+                            <button type="submit" class="submit-btn">Send Message</button>
+                        </div>
+                    </form>
+                </div>
+                
+                <div class="map-container">
+                    <h2>Our Location</h2>
+                    <div class="map-responsive">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3608.5418477099684!2d55.30004091501126!3d25.2653448838869!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f5cd4bd29d291%3A0xb78df85d2f8f78!2sDubai%20Industrial%20City!5e0!3m2!1sen!2sae!4v1650123456789!5m2!1sen!2sae" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>What areas do you serve?</h3>
+                    <p>SAL Industries primarily serves clients across the UAE, with particular focus on Dubai, Abu Dhabi, Sharjah, and other emirates. We also take on select projects throughout the GCC region.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>How can I request a quote?</h3>
+                    <p>You can request a quote by filling out our contact form above, calling our sales team directly, or by emailing your requirements to sales@salindustries.com. We aim to respond to all quote requests within 24-48 hours.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Do you offer site visits?</h3>
+                    <p>Yes, we offer site visits for project assessment and consultations. Our team of experts can come to your location to better understand your requirements and provide tailored solutions.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What industries do you work with?</h3>
+                    <p>We serve a wide range of industries including construction, hospitality (HoReCa), retail, manufacturing, interior design, and more. Visit our Industries page for more detailed information.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Start Your Project?</h2>
+                <p>Our team is ready to help bring your vision to life with quality craftsmanship and innovative solutions.</p>
+                <a href="#contact-form" class="cta-btn">Get in Touch Today</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>About SAL Industries</h3>
+                    <p>SAL Industries specializes in custom metal fabrication, offering innovative solutions for architectural, decorative, and commercial applications.</p>
+                    <p>We are committed to quality, precision, and customer satisfaction in every project we undertake.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="clients-projects.html">Clients & Projects</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Our Services</h3>
+                    <ul>
+                        <li><a href="services.html#laser-cutting">Laser Cutting (CNC)</a></li>
+                        <li><a href="services.html#kitchen-maintenance">Commercial Kitchens Maintenance</a></li>
+                        <li><a href="services.html#horeca-design">HoReCa Design & Feasibility</a></li>
+                        <li><a href="products.html#architectural">Architectural Systems</a></li>
+                        <li><a href="products.html#decorative">Decorative Solutions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>123 Business Avenue, Industrial Area, Dubai, UAE</div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>+971 2 345 6789</div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>info@salindustries.com</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="bottom-footer">
+            <div class="container">
+                <p>&copy; 2025 SAL Industries. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.13/js/intlTelInput.min.js"></script>
+    <script src="./js/script.js"></script>
+    <script src="./js/contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAL Industries</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.13/css/intlTelInput.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.13/js/intlTelInput.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="stylesheet" href="./css/home.css">
+
+    <!-- font links -->
+    <link href="https://fonts.cdnfonts.com/css/agrandir" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/tt-norms-pro" rel="stylesheet">
+
+</head>
+
+<body>
+    <style>
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            overflow-x: hidden;
+        }
+
+        .hero-section {
+            position: relative;
+            height: 100vh;
+            background: url('./images/background1.jpg') no-repeat center center/cover;
+        }
+
+        .header {
+            position: absolute;
+            border-bottom: none;
+            /* Ensure no border */
+            margin-bottom: 0;
+            /* Remove any margin */
+            top: 0;
+            width: 100%;
+            padding: 20px 40px;
+            z-index: 1000;
+            transition: all 0.3s ease;
+            background: transparent;
+        }
+
+        .header.scrolled {
+            position: fixed;
+            background: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .header.scrolled .logo {
+            height: 40px;
+        }
+
+        /* Update navigation styles */
+        .nav-menu li a {
+            font-family: 'Canva Sans', sans-serif;
+            font-weight: 400;
+            /* Regular weight by default */
+            font-size: 16px;
+            /* Adjust size as needed */
+            color: #333;
+            /* Default color */
+            transition: all 0.3s ease;
+        }
+
+        /* Bold on hover and active states */
+        .nav-menu li a:hover,
+        .nav-menu li.active a {
+            font-weight: bolder;
+            /* Bold on hover/active */
+            color: var(--secondary);
+            /* Your highlight color */
+        }
+
+        .nav-menu {
+            gap: 20px;
+            /* Adjust spacing between items */
+        }
+
+        .nav-menu li a {
+            padding: 10px 5px;
+            /* Comfortable click area */
+        }
+
+    </style>
+
+    <script>
+        window.addEventListener('scroll', function () {
+            const header = document.querySelector('.header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+    </script>
+    <div class="hero-section">
+
+        <!-- Header -->
+        <header class="header" style="box-shadow: none;">
+            <div class="container">
+                <div class="logo-nav">
+                    <a href="index.html" class="logo-link">
+                        <img src="./images/logos.png" alt="SAL Industries Logo" class="logo"
+                            style="height: 200px; position: absolute; margin-top: -70px; margin-left: -30px; align-content: baseline;">
+                    </a>
+                    <div class="mobile-toggle">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                    <ul class="nav-menu">
+                        <li class="active"><a href="index.html" id="nav-home" style="color: aliceblue;">Home</a></li>
+                        <li><a href="about.html" id="nav-about" style="color: aliceblue;">About</a></li>
+                        <li class="has-dropdown">
+                            <a href="products.html" id="nav-products" style="color: aliceblue;">Products & Services</a>
+                            <div class="dropdown-menu"
+                                style="width: 370px; background-color: rgba(192, 185, 185, 0.9); line-height: 1;">
+                                <ul>
+                                    <li style="border: none;"><a href="./products.html#architectural"
+                                            id="nav-architectural">Architectural &
+                                            Decorative</a></li>
+                                    <li style="border: none;"><a href="./products.html#system"
+                                            id="nav-cladding">Cladding & Systems</a></li>
+                                    <li style="border: none;"><a href="./products.html#laser-cutting"
+                                            id="nav-laser-cutting">Laser Cutting
+                                            (CNC)</a></li>
+                                    <li style="border: none;"><a href="./products.html#stainless-steel-fabrication"
+                                            id="nav-stainless-steel">Stainless Steel Fabrication Services</a></li>
+                                    <li style="border: none;"><a href="./products.html#custom-metal-fabrication"
+                                            id="nav-metal-fabrication">Metal Fabrication Services</a></li>
+                                    <li class="highlighted-item" style="border: none;"><a
+                                            href="./products.html#fabrication-trading"
+                                            id="nav-fabrication-trading">Fabrication & Trading | HoReCa/F&B</a></li>
+                                    <li class="highlighted-item" style="border: none;"><a
+                                            href="./products.html#commercial-kitchen-maintenance"
+                                            id="nav-kitchen-maintenance">Commercial Kitchen Maintenance</a></li>
+                                    <li class="highlighted-item" style="border: none;"><a
+                                            href="./products.html#commercial-kitchen-design"
+                                            id="nav-kitchen-design">Kitchen Design & Consultancy | HoReCa</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="has-dropdown">
+                            <a href="industries.html" id="nav-industries" style="color: aliceblue;">Industries</a>
+                            <div class="dropdown-menu" style="background-color: rgba(192, 185, 185, 0.9); line-height: 1;">
+                                <ul>
+                                    <li style="border: none;"><a href="industries.html#construction"
+                                            id="nav-construction">Constructions</a>
+                                    </li>
+                                    <li style="border: none;"><a href="industries.html#horeca"
+                                            id="nav-horeca">HoReCa</a></li>
+                                    <li style="border: none;"><a href="industries.html#retail" id="nav-retail">Retail &
+                                            Commercial Spaces</a>
+                                    </li>
+                                    <li style="border: none;"><a href="industries.html#manufacturing"
+                                            id="nav-manufacturing">Industrial &
+                                            Manufacturing</a></li>
+                                    <li style="border: none;"><a href="industries.html#interior-design"
+                                            id="nav-interior-design">Interior
+                                            Design & Fitout</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li><a href="./clients-projects.html" id="nav-clients-projects"
+                                style="color: aliceblue;">Clients & Projects</a></li>
+                        <li><a href="./contact.html" id="nav-contact" style="color: aliceblue;">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero Section with Slider -->
+        <section class="hero">
+            <div class="hero-overlay"></div>
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Metal Solutions for Every Though</h1><br />
+                    <p class="hero-subtitle">Custom Stainless Steel & Metal Fabrication & Design Services for
+                        Architectural, HoReCa, Decorative and Commercial Needs</p>
+                </div>
+            </div>
+            <div class="slider-nav">
+                <div class="slider-dot active"></div>
+                <div class="slider-dot"></div>
+                <div class="slider-dot"></div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>About SAL</h2>
+                </div>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>SAL Industries is a leading provider of custom metal fabrication and design services. With
+                            years of expertise in the
+                            industry, we deliver high-quality solutions for architectural systems, decorative elements,
+                            and HoReCa applications. Our
+                            commitment to excellence and innovation has made us the preferred choice for clients across
+                            various sectors. We
+                            combine traditional craftsmanship with cutting-edge technology to create products that stand
+                            the test of time.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Clients Section -->
+        <section class="clients-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Our Clients</h2>
+                </div>
+                <div class="clients-slider">
+                    <div class="slider-track">
+                        <div class="client-logo"><img src="./images/client_logo.png" alt="Client Logo"></div>
+                        <div class="client-logo"><img src="./images/client_logo.png" alt="Client Logo"></div>
+                        <div class="client-logo"><img src="./images/client_logo.png" alt="Client Logo"></div>
+                        <div class="client-logo"><img src="./images/client_logo.png" alt="Client Logo"></div>
+                        <div class="client-logo"><img src="./images/client_logo.png" alt="Client Logo"></div>
+                        <div class="client-logo"><img src="./images/client_logo.png" alt="Client Logo"></div>
+
+                        <!-- DUPLICATE -->
+                        <div class="client-logo"><img src="./images/client_logo.png" alt="Client Logo"></div>
+                        <div class="client-logo"><img src="./images/client_logo.png" alt="Client Logo"></div>
+                        <div class="client-logo"><img src="./images/client_logo.png" alt="Client Logo"></div>
+                        <div class="client-logo"><img src="./images/client_logo.png" alt="Client Logo"></div>
+                        <div class="client-logo"><img src="./images/client_logo.png" alt="Client Logo"></div>
+                        <div class="client-logo"><img src="./images/client_logo.png" alt="Client Logo"></div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact-page" class="contact-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Contact Request</h2>
+                </div>
+
+                <div class="contact-int">
+                    <p>Our range of metal fabrication services is designed with style, durability, and groundbreaking
+                        solutions in mind. For specific, distinctive needs and concepts that you want to be turned into
+                        a piece of metal, get in touch with SAL Industries.</p>
+                </div>
+
+                <div class="contact-content">
+                    <div class="contact-form-container">
+                        <form id="contactForm" action="./contact.php" method="post">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" placeholder="Your Name: (required)" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="company" name="company" placeholder="Your Company:">
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" placeholder="Your Email: (required)"
+                                    required>
+                            </div>
+                            <div class="form-group phone-group">
+                                <input type="tel" id="phone" name="phone" placeholder="Your Phone Number">
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" name="message" placeholder="Leave Your Message Here: (required)"
+                                    required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <button type="submit" class="btn btn-submit">SEND</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div class="contact-locations">
+                        <div class="location-card">
+                            <h3>Headquarter (UAE)</h3>
+                            <h4>SAL INDUSTRIES LLC.</h4>
+
+                            <div class="location-info">
+                                <div class="location-item">
+                                    <i class="fas fa-map-marker-alt" style="color: #444343;"></i>
+                                    <div>123 Business Avenue, Industrial Area, Dubai, UAE</div>
+                                </div>
+                                <div class="location-item">
+                                    <i class="fas fa-phone" style="color: #444343;"></i>
+                                    <div>+971 2 345 6789</div>
+                                </div>
+                                <div class="location-item">
+                                    <i class="fas fa-envelope" style="color: #444343;"></i>
+                                    <div>info@salindustries.com</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="location-card">
+                            <h3>Abu Dhabi Branch</h3>
+
+                            <div class="location-info">
+                                <div class="location-item">
+                                    <i class="fas fa-map-marker-alt" style="color: #444343;"></i>
+                                    <div>United Arab Emirates, AUH, Al Hisn, 20036</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="location-card">
+                            <h3>Saudi Branch</h3>
+                            <h4>SAL METAL CO. LTD</h4>
+
+                            <div class="location-info">
+                                <div class="location-item">
+                                    <i class="fas fa-map-marker-alt" style="color: #444343;"></i>
+                                    <div>3148 Industrial City, Eastern Ring Road, Riyadh 14567, Saudi Arabia</div>
+                                </div>
+                                <div class="location-item">
+                                    <i class="fas fa-phone" style="color: #444343;"></i>
+                                    <div>+966 53 870 5555</div>
+                                </div>
+                                <div class="location-item">
+                                    <i class="fas fa-envelope" style="color: #444343;"></i>
+                                    <div>info@salmetalksa.com</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-column">
+                        <h3>About SAL</h3>
+                        <p style="align-items: center; text-align: justify;">SAL Industries is a leading provider of custom metal fabrication and design services. With
+                            years of expertise in the
+                            industry, we deliver high-quality solutions for architectural systems, decorative elements,
+                            and HoReCa applications. Our
+                            commitment to excellence and innovation has made us the preferred choice for clients across
+                            various sectors. We
+                            combine traditional craftsmanship with cutting-edge technology to create products that stand
+                            the test of time..</p>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Quick Links</h3>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="products.html">Products</a></li>
+                            <li><a href="services.html">Services</a></li>
+                            <li><a href="clients-projects.html">Clients & Projects</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Our Services</h3>
+                        <ul>
+                            <li><a href="services.html#laser-cutting">Laser Cutting (CNC)</a></li>
+                            <li><a href="services.html#kitchen-maintenance">Commercial Kitchens Maintenance</a></li>
+                            <li><a href="services.html#horeca-design">HoReCa Design & Feasibility</a></li>
+                            <li><a href="products.html#architectural">Architectural Systems</a></li>
+                            <li><a href="products.html#decorative">Decorative Solutions</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Contact Us</h3>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>123 Business Avenue, Industrial Area, Dubai, UAE</div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>+971 2 345 6789</div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>info@salindustries.com</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="bottom-footer">
+                <div class="container">
+                    <p>&copy; 2025 SAL Industries. All Rights Reserved.</p>
+                </div>
+            </div>
+        </footer>
+        <script>
+            document.addEventListener('DOMContentLoaded', function () {
+                // Initialize the intl-tel-input
+                var phoneInput = document.querySelector("#phone");
+                var iti = window.intlTelInput(phoneInput, {
+                    initialCountry: "ae", // Set UAE as default
+                    preferredCountries: ["ae", "qa", "sa"], // Your business locations first
+                    separateDialCode: true,
+                    utilsScript: "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.13/js/utils.js"
+                });
+
+                // Optionally, validate the phone number on form submission
+                document.querySelector("#contactForm").addEventListener("submit", function (event) {
+                    // You can add validation here if needed
+                    if (phoneInput.value.trim()) {
+                        if (!iti.isValidNumber()) {
+                            event.preventDefault();
+                            alert("Please enter a valid phone number.");
+                        }
+                    }
+                });
+            });
+        </script>
+        <script src="./js/script.js"></script>
+</body>
+
+</html>
